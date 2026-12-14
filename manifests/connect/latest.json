@@ -6,8 +6,8 @@
   "latest_version": null,
   "publication_status": "published",
   "generated_at": "2026-12-14T15:10:45.922999+00:00",
-  "notes_zh": "Linux 服务端、Windows 统一客户端及 Android 现场端均为 1.3.6。SDK 分包公开下载，商业集成按对应授权使用。",
-  "notes_en": "Linux Server, unified Windows client and Android Field are 1.3.6. SDKs are delivered separately under authorization.",
+  "notes_zh": "官方软件为 1.3.6；客户端与服务端 SDK 已独立公开下载，商业使用按对应授权及合同执行。",
+  "notes_en": "Applications are 1.3.6. Client and Server SDKs are separately available for public download; commercial use remains subject to authorization and contract.",
   "publication_receipt_sha256": "5650dd1fde993aba51873573fda29f3eb0304c693ff96fe840b43d60d43a0955",
   "packages": [
     {
@@ -148,5 +148,7 @@
       ],
       "gitee_checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/HBRun-Connect-User-Guides-1.3.6.zip.sha256"
     }
-  ]
+  ],
+  "sdk_release_url": "https://github.com/hbstream/hbrun-downloads/releases/tag/hbrun-connect-sdk-v1.3.6",
+  "sdk_manifest_url": "https://raw.githubusercontent.com/hbstream/hbrun-downloads/main/manifests/connect/sdk-latest.json"
 }

@@ -1,11 +1,11 @@
 {
   "schema": "hbrun.connect.sdk-release/v1",
   "product_id": "hbrun_connect",
-  "version": "1.3.5",
-  "documentation_revision": 2,
-  "runtime_source_commit": "a04f1228d412b9a8e3dfcfc79a394890cf703382",
-  "documentation_commit": "ed6ddc71b57dc6f66f4f8747e40189bb40a61da1",
-  "release_tag": "hbrun-connect-sdk-v1.3.5-doc.2",
+  "version": "1.3.6",
+  "documentation_revision": 1,
+  "runtime_source_commit": "db1b5e42a5580c2dfb80fe6515876d731c4e8d8a",
+  "documentation_commit": "e36a63a0705bc1e61ff078ea498fd55baca6cf42",
+  "release_tag": "hbrun-connect-sdk-v1.3.6",
   "download_access": "public",
   "commercial_use": "existing_license_and_contract",
   "packages": [
@@ -17,17 +17,17 @@
         "windows"
       ],
       "interface": "DLL · C / C#",
-      "version": "1.3.5",
-      "filename": "hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-      "size": 40211220,
-      "sha256": "edbbfa2a7a144768b72ee469b534b6d08e6a6473dddf30beec4fb4cb1ec35316",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256",
+      "version": "1.3.6",
+      "filename": "hbrun-connect-native-sdk-1.3.6-windows-x64.zip",
+      "size": 40213479,
+      "sha256": "142414165453043ba787bef16496581d7383f712b6eaf889581af8fde6a1630d",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-native-sdk-1.3.6-windows-x64.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-native-sdk-1.3.6-windows-x64.zip.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-native-sdk-1.3.6-windows-x64.zip",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-native-sdk-1.3.6-windows-x64.zip.sha256"
         }
       ]
     },
@@ -39,17 +39,17 @@
         "android"
       ],
       "interface": "AAR · Java / Kotlin",
-      "version": "1.3.5",
-      "filename": "hbrun-connect-android-sdk-1.3.5.zip",
-      "size": 28185008,
-      "sha256": "834041a06e6caed10a493235f67d60952df36ff006898d5c1665dd3804b40acc",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip.sha256",
+      "version": "1.3.6",
+      "filename": "hbrun-connect-android-sdk-1.3.6.zip",
+      "size": 28190355,
+      "sha256": "36b18f4fc56e3d95402dbe274af818d57f31306d19c47886e6d6e671b22389a4",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-android-sdk-1.3.6.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-android-sdk-1.3.6.zip.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-android-sdk-1.3.6.zip",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-android-sdk-1.3.6.zip.sha256"
         }
       ]
     },
@@ -61,17 +61,17 @@
         "web"
       ],
       "interface": "JavaScript / TypeScript",
-      "version": "1.3.5",
-      "filename": "hbrun-connect-client-1.3.5.tgz",
-      "size": 271940,
-      "sha256": "88e51cb1fb877edf7c3e535f4377220d0ebd24fa8791cb80d11b0328a458f046",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz.sha256",
+      "version": "1.3.6",
+      "filename": "hbrun-connect-client-1.3.6.tgz",
+      "size": 272213,
+      "sha256": "679f31dec5d1768eab76bf6c48a80f9ddf43f6324991948a2aef97237205b4a0",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-client-1.3.6.tgz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-client-1.3.6.tgz.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-client-1.3.6.tgz",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-client-1.3.6.tgz.sha256"
         }
       ]
     },
@@ -83,21 +83,21 @@
         "web"
       ],
       "interface": "Node.js 24+ · HTTPS API",
-      "version": "1.3.5",
-      "filename": "hbrun-connect-server-1.3.5.tgz",
-      "size": 175048,
-      "sha256": "aacdf55e6ecfd890d887aef29a22dd4d62808534b54927bb4764e5f27268b341",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz.sha256",
+      "version": "1.3.6",
+      "filename": "hbrun-connect-server-1.3.6.tgz",
+      "size": 175341,
+      "sha256": "080c64628bc54c934952f5d7bbfcd8c7f1538fbd7d0b17ffc2d6edc9f28dc9ee",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-server-1.3.6.tgz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-server-1.3.6.tgz.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-server-1.3.6.tgz",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.6/hbrun-connect-server-1.3.6.tgz.sha256"
         }
       ]
     }
   ],
   "publication_verified": true,
-  "publication_receipt_sha256": "783e71e10f9ce1535d80257d0afb807a68e8248b24f7203938fcbe938ade6cfc"
+  "publication_receipt_sha256": "7f3489e32fe30af94b784df1edd5d358c5d7b45fe5de7335fedd1031ff5d46af"
 }
