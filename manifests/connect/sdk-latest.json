@@ -2,10 +2,10 @@
   "schema": "hbrun.connect.sdk-release/v1",
   "product_id": "hbrun_connect",
   "version": "1.3.5",
-  "documentation_revision": 1,
+  "documentation_revision": 2,
   "runtime_source_commit": "a04f1228d412b9a8e3dfcfc79a394890cf703382",
-  "documentation_commit": "0071c8325c82c212bc2dc213347ebb29a1280e69",
-  "release_tag": "hbrun-connect-sdk-v1.3.5",
+  "documentation_commit": "ed6ddc71b57dc6f66f4f8747e40189bb40a61da1",
+  "release_tag": "hbrun-connect-sdk-v1.3.5-doc.2",
   "download_access": "public",
   "commercial_use": "existing_license_and_contract",
   "packages": [
@@ -19,15 +19,15 @@
       "interface": "DLL · C / C#",
       "version": "1.3.5",
       "filename": "hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-      "size": 40132400,
-      "sha256": "3b18d33ba90c04d0d6dac569a3233356584f634ef7a198904a4a785e3a4b0fe0",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256",
+      "size": 40211220,
+      "sha256": "edbbfa2a7a144768b72ee469b534b6d08e6a6473dddf30beec4fb4cb1ec35316",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-native-sdk-1.3.5-windows-x64.zip.sha256"
         }
       ]
     },
@@ -41,15 +41,15 @@
       "interface": "AAR · Java / Kotlin",
       "version": "1.3.5",
       "filename": "hbrun-connect-android-sdk-1.3.5.zip",
-      "size": 28107928,
-      "sha256": "aa8ab8c731728c8aa680a0a491f2c87e083024c59b17f1f08da07e8555d62218",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-android-sdk-1.3.5.zip",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-android-sdk-1.3.5.zip.sha256",
+      "size": 28185008,
+      "sha256": "834041a06e6caed10a493235f67d60952df36ff006898d5c1665dd3804b40acc",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-android-sdk-1.3.5.zip",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-android-sdk-1.3.5.zip.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-android-sdk-1.3.5.zip.sha256"
         }
       ]
     },
@@ -63,15 +63,15 @@
       "interface": "JavaScript / TypeScript",
       "version": "1.3.5",
       "filename": "hbrun-connect-client-1.3.5.tgz",
-      "size": 221882,
-      "sha256": "ffb4a529f2dddc69759d1e14775da02b808cfa9a1d45a298b012edf872a9c4d9",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-client-1.3.5.tgz",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-client-1.3.5.tgz.sha256",
+      "size": 271940,
+      "sha256": "88e51cb1fb877edf7c3e535f4377220d0ebd24fa8791cb80d11b0328a458f046",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-client-1.3.5.tgz",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-client-1.3.5.tgz.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-client-1.3.5.tgz.sha256"
         }
       ]
     },
@@ -85,19 +85,19 @@
       "interface": "Node.js 24+ · HTTPS API",
       "version": "1.3.5",
       "filename": "hbrun-connect-server-1.3.5.tgz",
-      "size": 116950,
-      "sha256": "ba1538f3424c96092588ef13d131f0be970b8f94e4a292aed7e8449cdfaecaf2",
-      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-server-1.3.5.tgz",
-      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-server-1.3.5.tgz.sha256",
+      "size": 175048,
+      "sha256": "aacdf55e6ecfd890d887aef29a22dd4d62808534b54927bb4764e5f27268b341",
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz.sha256",
       "mirrors": [
         {
           "provider": "gitee",
-          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-server-1.3.5.tgz",
-          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5/hbrun-connect-server-1.3.5.tgz.sha256"
+          "url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz",
+          "checksum_url": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-sdk-v1.3.5-doc.2/hbrun-connect-server-1.3.5.tgz.sha256"
         }
       ]
     }
   ],
   "publication_verified": true,
-  "publication_receipt_sha256": "fce52f700a8ce2cc0b47ee6fe47b37be31ee0918e09659f2a3477b0ec4a91521"
+  "publication_receipt_sha256": "783e71e10f9ce1535d80257d0afb807a68e8248b24f7203938fcbe938ade6cfc"
 }

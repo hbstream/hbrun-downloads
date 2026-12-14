@@ -96,6 +96,6 @@ Get-FileHash -Algorithm SHA256 .\StreamGate-1.7.0-windows-x64-standard-installer
 
 ## Connect SDK 1.3.5
 
-[SDK release](https://github.com/hbstream/hbrun-downloads/releases/tag/hbrun-connect-sdk-v1.3.5) · [SDK catalog](manifests/connect/sdk-latest.json)
+[SDK release](https://github.com/hbstream/hbrun-downloads/releases/tag/hbrun-connect-sdk-v1.3.5-doc.2) · [SDK catalog](manifests/connect/sdk-latest.json)
 
 Client packages: Windows C ABI / C#, Android ARM Field, Web JS / TypeScript. Server package: Node.js 24+ trusted backend. SDK download access does not grant commercial integration, OEM or redistribution rights.
