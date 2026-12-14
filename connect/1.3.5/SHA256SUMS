@@ -1,0 +1,16 @@
+d6ced340dab410fb3059d5238afdb40f9c126c1cd4b030dc946b88b48610fefe  hbrun-connect-server-1.3.5-linux-x86_64.tar.gz
+c9cc5560bfe711b5f04c6f737c7d03a3dd616b6a38407b82407769bcd33363dc  hbrun-connect-server-1.3.5-linux-x86_64.tar.gz.sha256
+03edae3b244f01b266fe8ac299cf5811415d9868a68c742e193efeb57ff714c1  hbrun-connect-server-1.3.5-linux-arm64.tar.gz
+9e52c00ad3b84303d5b1847a2de46a00629be0e0efe917f5c9b6a5124edf2c8a  hbrun-connect-server-1.3.5-linux-arm64.tar.gz.sha256
+6ba58d5fe2cb510cf1c4c1a8bb63e98b8feba0d607ecd6903e49df310843ff2a  hbrun-connect-field-1.3.5-android.apk
+fdd6631070d50ce2511431fc1d163fd19199c2ee8bf2c45968bc21c30d1f26f8  hbrun-connect-field-1.3.5-android.apk.sha256
+d4f9b427800c956fbe734a3e2cc6ffe41379c24ca5356ba523e55c6acfb5ebcd  hbrun-connect-client-1.3.5-windows-x64-setup.exe
+c32b31be3d33a06814000288195116d8bc867433ed0b3187ce39381e441c5578  hbrun-connect-client-1.3.5-windows-x64-setup.exe.sha256
+38d19f1cbe2bf0bb7c8202d01333c0af956e6570361dcd528b2906259d2d4c19  hbrun-connect-client-1.3.5-windows-x64-portable.zip
+92bd06842cb6f0e4327dba8029c5251db85c9464a4398947bfc5011e58edb3f4  hbrun-connect-client-1.3.5-windows-x64-portable.zip.sha256
+f012ee3a1376723e46e87116a8e9436e9836f11cca6deea9a562aca343f57e5e  HBRun-Connect-User-Guides-1.3.5.zip
+378b3b225d0da3c0f3a504839eae0848596cf241d5d297680b89119f7755593b  HBRun-Connect-User-Guides-1.3.5.zip.sha256
+1d8612fe4f550b1995b8cbfcac0ed3d3c265142529e97484bcdeac4b84276bdb  hbrun-connect-server-1.3.5-linux-x86_64.release-attestation.json
+30c9bb63aade87e5827cdf5e530f686a66aa7840c76d5385c8cef7c326f7db02  hbrun-connect-server-1.3.5-linux-arm64.release-attestation.json
+1dca0464f71315c85d39a2aa0bb2c19ad05116fbd048013f0ca685df08d69611  release-index.json
+308e4f92fa1f3eb2abe3b17bf44c5e5818a26b26f1c2a709a52de8ac17cf43b7  RELEASE_NOTES.md
