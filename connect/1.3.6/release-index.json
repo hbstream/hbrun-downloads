@@ -1,0 +1,170 @@
+{
+  "schema": "hbrun.connect.public-release/v2",
+  "layout_schema": "hbrun.release-layout/v1",
+  "checksums_format": "relative-path-v1",
+  "product_id": "hbrun_connect",
+  "product_name": "HBRun Connect",
+  "version": "1.3.6",
+  "release_date": "2026-12-14",
+  "publication_status": "publication_ready",
+  "release_tag": "hbrun-connect-v1.3.6",
+  "windows_client_profile": "unified",
+  "source_candidate": {
+    "candidate_id": "hbrun-connect-internal-1.3.6-db1b5e42a558",
+    "source_commit": "db1b5e42a5580c2dfb80fe6515876d731c4e8d8a",
+    "manifest_sha256": "d271f890153569bea341717b728f4551605734af0f1396f6dada24ca5d9fea24"
+  },
+  "source_stage_index_sha256": "0014b814ddafd1cfedd35f319517893bf8c9c770d833fafd1821faff4b5bcf59",
+  "trust": {
+    "cms_package_signature": "not_used",
+    "windows_authenticode": "not_used",
+    "windows_install_notice": "unknown_publisher_expected_verify_https_size_sha256",
+    "android_release_signature": "verified_v2_v3",
+    "android_signer_certificate_sha256": "624596ada75e6cc2a991e49f1fbabc5542a9f3c2209dbeb6d66163cb8bdaca86",
+    "server_release_attestation": {
+      "filename": "hbrun-connect-server-1.3.6-linux-x86_64.release-attestation.json",
+      "size_bytes": 880,
+      "sha256": "2ce50b19c568bbfaa76949b96dba46f429d261a6de10189c151a14462b341ad6",
+      "key_id": "connect-license-prod-v1",
+      "public_key_spki_sha256": "87a2578538f688b24f953162d2eea79bc89b61a34887d7c33829d2a44a86e7d4",
+      "manifest_sha256": "b295037734b28d002fc0f41a02a55e95b9edb32ac5c342baab38138a6705e0a2"
+    },
+    "server_release_attestation_arm64": {
+      "filename": "hbrun-connect-server-1.3.6-linux-arm64.release-attestation.json",
+      "size_bytes": 879,
+      "sha256": "bed865d8fd9406422158450906d2b84d08cae249ba01a2f41ba7edf6244b2940",
+      "key_id": "connect-license-prod-v1",
+      "public_key_spki_sha256": "87a2578538f688b24f953162d2eea79bc89b61a34887d7c33829d2a44a86e7d4",
+      "manifest_sha256": "5133976c59f11aa72bf6f6a4185c29b6ba09333841a5a51d33d529ba090072ca"
+    }
+  },
+  "downloads": [
+    {
+      "id": "server_linux_x64",
+      "component": "server",
+      "label_zh": "Linux x86_64 服务端",
+      "label_en": "Linux x86_64 Server",
+      "version": "1.3.6",
+      "platform": "linux_x86_64",
+      "artifact_type": "tar.gz",
+      "package_role": "server",
+      "filename": "hbrun-connect-server-1.3.6-linux-x86_64.tar.gz",
+      "size_bytes": 1373108241,
+      "sha256": "53a3a61ff63fa20b04041bcd3cdb60ec09613dd5fb553869a08d4c36eec60b5f",
+      "signature": "sha256_and_rs256_release_attestation",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-x86_64.tar.gz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-x86_64.tar.gz.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-x86_64.tar.gz.sha256"
+      }
+    },
+    {
+      "id": "server_linux_arm64",
+      "component": "server",
+      "label_zh": "Linux ARM64 服务端",
+      "label_en": "Linux ARM64 Server",
+      "version": "1.3.6",
+      "platform": "linux_arm64",
+      "artifact_type": "tar.gz",
+      "package_role": "server",
+      "filename": "hbrun-connect-server-1.3.6-linux-arm64.tar.gz",
+      "size_bytes": 1350544244,
+      "sha256": "c10447789639b60f5c9cd875f2326772bea49a1cf84fb543117690b2c184de9d",
+      "signature": "sha256_and_rs256_release_attestation",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-arm64.tar.gz",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-arm64.tar.gz.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-server-1.3.6-linux-arm64.tar.gz.sha256"
+      }
+    },
+    {
+      "id": "field_android",
+      "component": "field_client",
+      "label_zh": "Android 现场端 APK",
+      "label_en": "Android Field APK",
+      "version": "1.3.6",
+      "platform": "android",
+      "artifact_type": "apk",
+      "package_role": "mobile-app",
+      "filename": "hbrun-connect-field-1.3.6-android.apk",
+      "size_bytes": 27985994,
+      "sha256": "95cc9a470dca3bb92301e85e01d7a28059903019ccddd981db31d1e252241139",
+      "signature": "android_apk_v2_v3",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-field-1.3.6-android.apk",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-field-1.3.6-android.apk.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-field-1.3.6-android.apk.sha256",
+        "gitee": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-field-1.3.6-android.apk"
+      }
+    },
+    {
+      "id": "client_windows_x64_installer",
+      "component": "client",
+      "label_zh": "Windows x64 客户端安装包",
+      "label_en": "Windows x64 Client Setup",
+      "version": "1.3.6",
+      "platform": "windows_x86_64",
+      "artifact_type": "windows-installer",
+      "package_role": "installer",
+      "filename": "hbrun-connect-client-1.3.6-windows-x64-setup.exe",
+      "size_bytes": 45852560,
+      "sha256": "a7a9368cb59ef3f9f51eb28524b01f65e8172910b0463c1bd18d5be479672a73",
+      "signature": "unsigned_sha256",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-setup.exe",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-setup.exe.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-setup.exe.sha256",
+        "gitee": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-setup.exe"
+      }
+    },
+    {
+      "id": "client_windows_x64_portable",
+      "component": "client",
+      "label_zh": "Windows x64 客户端绿色包",
+      "label_en": "Windows x64 Client portable package",
+      "version": "1.3.6",
+      "platform": "windows_x86_64",
+      "artifact_type": "windows-portable-zip",
+      "package_role": "portable",
+      "filename": "hbrun-connect-client-1.3.6-windows-x64-portable.zip",
+      "size_bytes": 64630131,
+      "sha256": "188300d9de68b02330c9399a8c6a8dab2da398b10a5863cdc913c98df6e7441e",
+      "signature": "unsigned_sha256",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-portable.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-portable.zip.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-portable.zip.sha256",
+        "gitee": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/hbrun-connect-client-1.3.6-windows-x64-portable.zip"
+      }
+    },
+    {
+      "id": "customer_documents",
+      "component": "documentation",
+      "label_zh": "三语使用手册",
+      "label_en": "User guides in three languages",
+      "version": "1.3.6",
+      "platform": "cross_platform",
+      "artifact_type": "document-zip",
+      "package_role": "documentation",
+      "filename": "HBRun-Connect-User-Guides-1.3.6.zip",
+      "size_bytes": 974638,
+      "sha256": "f65650436c127be107ba0da34cf172f0b23f257eb25a883006873bcec2a223df",
+      "signature": "sha256_over_official_https",
+      "license_required": false,
+      "download_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/HBRun-Connect-User-Guides-1.3.6.zip",
+      "checksum_url": "https://github.com/hbstream/hbrun-downloads/releases/download/hbrun-connect-v1.3.6/HBRun-Connect-User-Guides-1.3.6.zip.sha256",
+      "mirrors": {
+        "gitee_checksum": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/HBRun-Connect-User-Guides-1.3.6.zip.sha256",
+        "gitee": "https://gitee.com/hbstream/connect-downloads/releases/download/hbrun-connect-v1.3.6/HBRun-Connect-User-Guides-1.3.6.zip"
+      }
+    }
+  ],
+  "source_release_index_sha256": "0e77ce66b1abb14f2e822a5f700e89ca36abe5ebbebee30a60afa7bd569ec97e",
+  "source_release_notes_sha256": "8b76513c128554dfa883fcc5929db1fd90bc51e9254e7569b88848c0d61f3fd2",
+  "document_scope": "user_guides_only; integration_documents_ship_with_licensed_sdks"
+}
