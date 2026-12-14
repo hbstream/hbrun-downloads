@@ -19,7 +19,7 @@ StreamCore SDK demo source and runnable demo packages are published separately i
 
 StreamCall has ten verified release packages on GitHub. Its [Gitee mirror](https://gitee.com/hbstream/streamcall-downloads/releases/tag/streamcall-server-v1.2.2-endpoint-v1.2.2) carries the nine official-endpoint and SDK packages; the large offline Server archive is GitHub-only. Official applications are Windows EXE/ZIP, Linux x86_64 TGZ, and Android ARM APK. macOS, iOS, Linux aarch64, and Windows Server are not included. StreamCall Server starts in Free Edition when no signed license is imported; downloading a package does not grant commercial API, SDK integration, or OEM rights. Previous releases are retained.
 
-HBRun Connect 1.3.5 includes Linux x86_64/ARM64 Server, a unified Windows client and the signed Android Field app. User guides ship with applications. SDKs and integration documentation remain separately authorized. The Gitee mirror carries clients and checksums; the two large Linux archives use GitHub. Windows executables do not use Authenticode; verify HTTPS, size and SHA-256.
+HBRun Connect 1.3.5 provides Linux Server, Windows clients and the Android Field app. Client and Server SDKs are now separately available for public download, with matching offline help, examples and checksums. Commercial integration and redistribution continue to require the applicable authorization. The two large Linux application archives use GitHub; Gitee mirrors clients, SDKs and checksums. Windows executables are not Authenticode-signed; verify HTTPS and SHA-256.
 
 ### Official Links
 
@@ -65,7 +65,7 @@ StreamCore SDK 演示程序源码和可运行演示包在 [hbstream/streamcore-s
 
 GitHub 提供 StreamCall 本次 10 个已校验交付包；[Gitee 镜像](https://gitee.com/hbstream/streamcall-downloads/releases/tag/streamcall-server-v1.2.2-endpoint-v1.2.2) 提供其中 9 个官方终端与 SDK 包，大型离线服务端包仅通过 GitHub 提供。官方应用为 Windows EXE/ZIP、Linux x86_64 TGZ 与 Android ARM APK；macOS、iOS、Linux aarch64 和 Windows 服务端不属于本次交付。未导入签名授权时服务端按免费版运行；下载不授予商业 API、SDK 集成或 OEM 权利。旧版本保留。
 
-HBRun Connect 1.3.5 提供 Linux x86_64/ARM64 服务端、Windows 统一客户端和正式签名的 Android 现场端。使用说明随程序提供，SDK 和集成文档按授权另行交付。Gitee 提供客户端及校验镜像，两份超限的 Linux 主包从 GitHub 下载。Windows 沿用无 Authenticode 策略，请核对 HTTPS、文件大小和 SHA-256。
+HBRun Connect 1.3.5 provides Linux Server, Windows clients and the Android Field app. Client and Server SDKs are now separately available for public download, with matching offline help, examples and checksums. Commercial integration and redistribution continue to require the applicable authorization. The two large Linux application archives use GitHub; Gitee mirrors clients, SDKs and checksums. Windows executables are not Authenticode-signed; verify HTTPS and SHA-256.
 
 ### 官方入口
 
@@ -93,3 +93,9 @@ HBRun Connect 1.3.5 提供 Linux x86_64/ARM64 服务端、Windows 统一客户�
 ```powershell
 Get-FileHash -Algorithm SHA256 .\StreamGate-1.7.0-windows-x64-standard-installer.exe
 ```
+
+## Connect SDK 1.3.5
+
+[SDK release](https://github.com/hbstream/hbrun-downloads/releases/tag/hbrun-connect-sdk-v1.3.5) · [SDK catalog](manifests/connect/sdk-latest.json)
+
+Client packages: Windows C ABI / C#, Android ARM Field, Web JS / TypeScript. Server package: Node.js 24+ trusted backend. SDK download access does not grant commercial integration, OEM or redistribution rights.
